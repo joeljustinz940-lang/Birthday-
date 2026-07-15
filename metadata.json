@@ -1,0 +1,6 @@
+{
+  "name": "Birthday Wishes",
+  "description": "A luxurious, premium single-page Birthday Wishes website with a black, pink, and purple theme featuring glowing animations, birthday games, a blowing candles simulator, a memory gallery, and a secret letter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

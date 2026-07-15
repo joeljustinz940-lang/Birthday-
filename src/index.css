@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Great+Vibes&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", sans-serif;
+  --font-handwriting: "Great Vibes", cursive;
+  
+  --color-matte-black: #0D0D0D;
+  --color-neon-pink: #FF4FA3;
+  --color-royal-purple: #7B2CBF;
+
+  --animate-spin-slow: spin 12s linear infinite;
+}
+
+/* Custom glow borders and scrollbar styles */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0D0D0D;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1C1C1E;
+  border-radius: 99px;
+  border: 2px solid #0D0D0D;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #FF4FA3;
+}
